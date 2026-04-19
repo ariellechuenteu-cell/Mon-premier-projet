@@ -1,0 +1,66 @@
+h1 {
+  color: forestgreen;
+  font-size: 25px;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+}
+.para_1 {
+  text-align: center;
+  text-transform: capitalize;
+  text-decoration: overline;
+  color: blue;
+  line-height: 50px;
+  font-weight: bolder;
+  font-style: italic;
+}
+.Container {
+  display: flex;
+}
+.p1 {
+  border: none;
+  border-radius: 20px;
+  width: 300px;
+  height: 350px;
+  background-color: chocolate;
+}
+.p2 {
+  border: none;
+  border-radius: 20px;
+  width: 300px;
+  height: 350px;
+  background-color: chocolate;
+  margin-left: 20px;
+}
+.p3 {
+  border: none;
+  width: 300px;
+  height: 350px;
+  background-color: chocolate;
+  margin-left: 20px;
+  border-top-right-radius: 20px;
+  border-bottom-left-radius: 20px;
+}
+.bloc {
+  display: inline-block;
+}
+.Nom {
+  text-align: center;
+}
+.baby {
+  border-radius: 20px;
+  background-color: blue;
+  opacity: 0.4;
+  width: 800px;
+  height: 350px;
+  text-align: center;
+}
+input {
+  width: 300px;
+  height: 50px;
+  margin-top: 20px;
+}
+textarea {
+  width: 612px;
+  height: 80px;
+  margin-top: 10px;
+}
